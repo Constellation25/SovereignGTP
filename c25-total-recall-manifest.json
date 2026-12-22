@@ -1,0 +1,25 @@
+{
+  "repo": "Constellation25/SovereignGTP",
+  "stack": [
+    ".json(4)",
+    "no_ext(3)",
+    ".html(3)",
+    ".yml(2)"
+  ],
+  "what_it_does": "Sovereign AIOS Node** \u2022 `Constellation25/SovereignGTP` \u2022 License: `Apache-2.0",
+  "file_count": 21,
+  "gh_pages_url": "https://constellation25.github.io/SovereignGTP/",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/SovereignGTP/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-sovereigngtp/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/SovereignGTP/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/c25-sovereigngtp/README.md",
+    "recovered://ALL-FILES/termux_home/constellation25-os/services/sovereigngtp/CLAIM_OF_ORIGIN.md",
+    "recovered://ALL-FILES/termux_home/constellation25-os/services/sovereigngtp/README.md",
+    "recovered://ALL-FILES/termux_home/constellation25-os/services/sovereigngtp/README_SCAF.md",
+    "recovered://ALL-FILES/termux_home/constellation25.v1/repos/SovereignGTP/README.md",
+    "recovered://ALL-FILES/termux_home/constellation25.v1/repos/c25-sovereigngtp/README.md",
+    "recovered://ALL-FILES/termux_home/github/sovereigngtp/CLAIM_OF_ORIGIN.md"
+  ],
+  "synced_at": "2026-12-21T21:14:58.191533"
+}
